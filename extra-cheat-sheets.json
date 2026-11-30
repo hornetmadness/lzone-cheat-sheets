@@ -853,105 +853,105 @@
     "github": "DrkSephy/es6-cheatsheet",
     "type": "Cheat Sheet",
     "category": "Programming",
-    "stars": 13290,
-    "forks": 1109,
-    "last_updated": "2026-10-30"
+    "stars": 13280,
+    "forks": 1107,
+    "last_updated": "2026-11-30"
   },
   "DevOps Video Tutorials": {
     "github": "antonputra/tutorials",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 4708,
-    "forks": 3117,
-    "last_updated": "2026-10-30"
+    "stars": 4728,
+    "forks": 3122,
+    "last_updated": "2026-11-30"
   },
   "Ansible Tutorial": {
     "github": "leucos/ansible-tuto",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 2295,
+    "stars": 2292,
     "forks": 702,
-    "last_updated": "2026-10-30"
+    "last_updated": "2026-11-30"
   },
   "SAP Tutorials": {
     "github": "sap-tutorials/Tutorials",
     "filePattern": "^tutorials/(.+)\\.md$",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 932,
-    "forks": 846,
-    "last_updated": "2026-10-30"
+    "stars": 944,
+    "forks": 829,
+    "last_updated": "2026-11-30"
   },
   "Linux XDP Tutorial": {
     "github": "xdp-project/xdp-tutorial",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 2993,
-    "forks": 665,
-    "last_updated": "2026-10-30"
+    "stars": 3003,
+    "forks": 666,
+    "last_updated": "2026-11-30"
   },
   "Bayesian Modelling in Python": {
     "github": "markdregan/Bayesian-Modelling-in-Python",
     "filePattern": "^(README)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 2503,
-    "forks": 403,
-    "last_updated": "2026-10-30"
+    "stars": 2500,
+    "forks": 402,
+    "last_updated": "2026-11-30"
   },
   "Docker Getting Started": {
     "github": "docker/getting-started",
     "filePattern": "^docs/tutorial/(.+).md",
     "type": "Cheat Sheet",
     "category": "DevOps",
-    "stars": 3090,
-    "forks": 6337,
-    "last_updated": "2026-10-30"
+    "stars": 3095,
+    "forks": 6327,
+    "last_updated": "2026-11-30"
   },
   "Documentation Docker": {
     "github": "docker/docs",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 4678,
-    "forks": 8529,
-    "last_updated": "2026-10-30"
+    "stars": 4701,
+    "forks": 8585,
+    "last_updated": "2026-11-30"
   },
   "Docker Cheat Sheet": {
     "github": "wsargent/docker-cheat-sheet",
     "category": "DevOps",
     "type": "Cheat Sheet",
-    "stars": 22559,
-    "forks": 4595,
-    "last_updated": "2026-10-30"
+    "stars": 22557,
+    "forks": 4592,
+    "last_updated": "2026-11-30"
   },
   "Python pdb Tutorial": {
     "github": "spiside/pdb-tutorial",
     "filePattern": "^(README)\\.md$",
     "category": "DevOps",
     "type": "Cheat Sheet",
-    "stars": 926,
-    "forks": 115,
-    "last_updated": "2026-10-30"
+    "stars": 954,
+    "forks": 126,
+    "last_updated": "2026-11-30"
   },
   "GDB Cheat Sheet": {
     "github": "reveng007/GDB-Cheat-Sheet",
     "category": "DevOps",
     "type": "Cheat Sheet",
-    "stars": 34,
+    "stars": 35,
     "forks": 9,
-    "last_updated": "2026-10-30"
+    "last_updated": "2026-11-30"
   },
   "DevSecOps SLSA Framework": {
     "github": "slsa-framework/slsa",
     "filePattern": "^(.+)\\.md$",
     "category": "DevOps",
     "type": "Documentation",
-    "stars": 1954,
-    "forks": 295,
-    "last_updated": "2026-10-30"
+    "stars": 1974,
+    "forks": 302,
+    "last_updated": "2026-11-30"
   },
   "DevSecOps Maturity Model": {
     "github": "devsecopsmaturitymodel/DevSecOps-MaturityModel",
@@ -959,25 +959,25 @@
     "category": "DevOps",
     "type": "Documentation",
     "stars": 596,
-    "forks": 353,
-    "last_updated": "2026-10-30"
+    "forks": 350,
+    "last_updated": "2026-11-30"
   },
   "Network Segmentation Cheat Sheet": {
     "github": "sergiomarotco/Network-segmentation-cheat-sheet",
     "filePattern": "^(.+)\\.md$",
     "category": "DevOps",
     "type": "Cheat Sheet",
-    "stars": 3499,
-    "forks": 285,
-    "last_updated": "2026-10-30"
+    "stars": 3505,
+    "forks": 284,
+    "last_updated": "2026-11-30"
   },
   "Kafka Architecture": {
     "github": "anhthii/kafka-notes",
     "category": "Architecture",
     "type": "Documentation",
     "stars": 132,
-    "forks": 66,
-    "last_updated": "2026-10-30"
+    "forks": 68,
+    "last_updated": "2026-11-30"
   },
   "Databases Introduction": {
     "github": "anhthii/database-notes",
@@ -986,7 +986,7 @@
     "type": "Book",
     "stars": 62,
     "forks": 22,
-    "last_updated": "2026-10-30"
+    "last_updated": "2026-11-30"
   },
   "ElasticSearch Examples": {
     "github": "elastic/examples",
@@ -994,8 +994,8 @@
     "category": "DevOps",
     "type": "Documentation",
     "stars": 2646,
-    "forks": 1203,
-    "last_updated": "2026-10-30"
+    "forks": 1199,
+    "last_updated": "2026-11-30"
   },
   "ElasticSearch Architecture": {
     "github": "gose/elastic-architectures",
@@ -1011,7 +1011,7 @@
     "type": "Documentation",
     "stars": 25,
     "forks": 2,
-    "last_updated": "2026-10-30"
+    "last_updated": "2026-11-30"
   },
   "Architecture Domain Driven Hexagon": {
     "github": "Sairyss/domain-driven-hexagon",
