@@ -6,7 +6,7 @@
     "category": "DevOps",
     "stars": 344,
     "forks": 524,
-    "last_updated": "2026-11-02"
+    "last_updated": "2026-12-02"
   },
   "Video Tutorials": {
     "github": "lwindolf/lzone-cheat-sheets",
@@ -15,72 +15,72 @@
     "category": "DevOps",
     "stars": 344,
     "forks": 524,
-    "last_updated": "2026-11-02"
+    "last_updated": "2026-12-02"
   },
   "Cognitive Load": {
     "github": "zakirullin/cognitive-load",
     "type": "Tutorial",
     "category": "Programming",
-    "stars": 12528,
-    "forks": 309,
-    "last_updated": "2026-11-02"
+    "stars": 12561,
+    "forks": 311,
+    "last_updated": "2026-12-02"
   },
   "LearnXinYMinutes": {
     "github": "adambard/learnxinyminutes-docs",
     "type": "Tutorial",
     "category": "Programming",
-    "stars": 12374,
-    "forks": 3706,
-    "last_updated": "2026-11-02"
+    "stars": 12394,
+    "forks": 3717,
+    "last_updated": "2026-12-02"
   },
   "Awesome Python": {
     "github": "vinta/awesome-python",
     "filePattern": "^(README)\\.md$",
     "type": "Awesome",
     "category": "Programming",
-    "stars": 331816,
-    "forks": 29047,
-    "last_updated": "2026-11-02"
+    "stars": 338557,
+    "forks": 29174,
+    "last_updated": "2026-12-02"
   },
   "Awesome GraphQL": {
     "github": "chentsulin/awesome-graphql",
     "type": "Awesome",
     "category": "Programming",
-    "stars": 15156,
-    "forks": 1248,
-    "last_updated": "2026-11-02"
+    "stars": 15178,
+    "forks": 1251,
+    "last_updated": "2026-12-02"
   },
   "Awesome Cheat Sheets": {
     "github": "detailyang/awesome-cheatsheet",
     "type": "Awesome",
     "category": "Programming",
-    "stars": 8650,
-    "forks": 1080,
-    "last_updated": "2026-11-02"
+    "stars": 8710,
+    "forks": 1083,
+    "last_updated": "2026-12-02"
   },
   "Awesome CS Courses": {
     "github": "prakhar1989/awesome-courses",
     "type": "Awesome",
     "category": "Programming",
-    "stars": 72470,
-    "forks": 8471,
-    "last_updated": "2026-11-02"
+    "stars": 73332,
+    "forks": 8476,
+    "last_updated": "2026-12-02"
   },
   "Awesome Public Datasets": {
     "github": "awesomedata/awesome-public-datasets",
     "type": "Awesome",
     "category": "Programming",
-    "stars": 79899,
-    "forks": 11935,
-    "last_updated": "2026-11-02"
+    "stars": 80618,
+    "forks": 11977,
+    "last_updated": "2026-12-02"
   },
   "Awesome OSINT": {
     "github": "jivoi/awesome-osint",
     "type": "Awesome",
     "category": "Security",
-    "stars": 30633,
-    "forks": 4250,
-    "last_updated": "2026-11-02"
+    "stars": 31546,
+    "forks": 4400,
+    "last_updated": "2026-12-02"
   },
   "Awesome OpenPolicyAgent": {
     "github": "StyraInc/awesome-opa",
@@ -94,62 +94,62 @@
     "github": "DovAmir/awesome-design-patterns",
     "type": "Awesome",
     "category": "Architecture",
-    "stars": 49581,
-    "forks": 3313,
-    "last_updated": "2026-11-02"
+    "stars": 49973,
+    "forks": 3309,
+    "last_updated": "2026-12-02"
   },
   "Awesome Scalability": {
     "github": "binhnguyennus/awesome-scalability",
     "filePattern": "^(README)\\.md$",
     "type": "Awesome",
     "category": "Architecture",
-    "stars": 75284,
-    "forks": 7220,
-    "last_updated": "2026-11-02"
+    "stars": 76172,
+    "forks": 7248,
+    "last_updated": "2026-12-02"
   },
   "Learning freeCodeCamp": {
     "github": "freeCodeCamp/freeCodeCamp",
     "filePattern": "^(README)\\.md$",
     "category": "Programming",
     "type": "Tutorial",
-    "stars": 458374,
-    "forks": 48180,
-    "last_updated": "2026-11-02"
+    "stars": 459868,
+    "forks": 47357,
+    "last_updated": "2026-12-02"
   },
   "Learn Regex": {
     "github": "ziishaned/learn-regex",
     "filePattern": "^(README)\\.md$",
     "category": "Programming",
     "type": "Cheat Sheet",
-    "stars": 46065,
-    "forks": 6097,
-    "last_updated": "2026-11-02"
+    "stars": 46029,
+    "forks": 6078,
+    "last_updated": "2026-12-02"
   },
   "Github Cheat Sheet": {
     "github": "tiimgreen/github-cheat-sheet",
     "filePattern": "^(README)\\.md$",
     "category": "Programming",
     "type": "Cheat Sheet",
-    "stars": 60089,
-    "forks": 5504,
-    "last_updated": "2026-11-02"
+    "stars": 60748,
+    "forks": 5490,
+    "last_updated": "2026-12-02"
   },
   "devhints.io": {
     "github": "rstacruz/cheatsheets",
     "category": "DevOps",
     "type": "Cheat Sheet",
-    "stars": 14469,
-    "forks": 3563,
-    "last_updated": "2026-11-02"
+    "stars": 14497,
+    "forks": 3554,
+    "last_updated": "2026-12-02"
   },
   "WTFJS": {
     "github": "denysdovhan/wtfjs",
     "filePattern": "^(README)\\.md$",
     "category": "Programming",
     "type": "Book",
-    "stars": 37686,
-    "forks": 2676,
-    "last_updated": "2026-11-02"
+    "stars": 37688,
+    "forks": 2669,
+    "last_updated": "2026-12-02"
   },
   "JS Promise Cookbook": {
     "github": "mattdesl/promise-cookbook",
@@ -158,85 +158,85 @@
     "type": "Book",
     "stars": 1608,
     "forks": 186,
-    "last_updated": "2026-11-02"
+    "last_updated": "2026-12-02"
   },
   "Typescript Handbook": {
     "github": "microsoft/TypeScript-Website",
     "filePattern": "^packages/documentation/copy/en/handbook-v2/(.+)\\.md$",
     "category": "Development",
     "type": "Book",
-    "stars": 2552,
-    "forks": 1528,
-    "last_updated": "2026-11-02"
+    "stars": 2565,
+    "forks": 1536,
+    "last_updated": "2026-12-02"
   },
   "Pure Bash Bible": {
     "github": "dylanaraps/pure-bash-bible",
     "filePattern": "^(README)\\.md$",
     "category": "DevOps",
     "type": "Book",
-    "stars": 41705,
-    "forks": 3656,
-    "last_updated": "2026-11-02"
+    "stars": 41706,
+    "forks": 3651,
+    "last_updated": "2026-12-02"
   },
   "Bash Handbook": {
     "github": "denysdovhan/bash-handbook",
     "category": "DevOps",
     "type": "Book",
-    "stars": 6087,
+    "stars": 6091,
     "forks": 757,
-    "last_updated": "2026-11-02"
+    "last_updated": "2026-12-02"
   },
   "Bash Streams Handbook": {
     "github": "miguelmota/bash-streams-handbook",
     "category": "DevOps",
     "type": "Cheat Sheet",
-    "stars": 264,
+    "stars": 263,
     "forks": 20,
-    "last_updated": "2026-11-02"
+    "last_updated": "2026-12-02"
   },
   "Learn Vim": {
     "github": "iggredible/Learn-Vim",
     "category": "DevOps",
     "type": "Tutorial",
-    "stars": 15350,
-    "forks": 1143,
-    "last_updated": "2026-11-02"
+    "stars": 15374,
+    "forks": 1146,
+    "last_updated": "2026-12-02"
   },
   "FastAI Fastbook": {
     "github": "fastai/fastbook",
     "filePattern": "^(README)\\.md$",
     "category": "ML",
     "type": "Book",
-    "stars": 25444,
+    "stars": 25535,
     "forks": 9485,
-    "last_updated": "2026-11-02"
+    "last_updated": "2026-12-02"
   },
   "OWASP Cheat Sheets Series": {
     "github": "OWASP/CheatSheetSeries",
     "filePattern": "^cheatsheets/(.+)\\.md$",
     "category": "Security",
     "type": "Cheat Sheet",
-    "stars": 33837,
-    "forks": 4707,
-    "last_updated": "2026-11-02"
+    "stars": 34293,
+    "forks": 4809,
+    "last_updated": "2026-12-02"
   },
   "eg Cheat Sheets": {
     "github": "srsudar/eg",
     "filePattern": "^eg/examples/([^/]+)\\.md$",
     "category": "DevOps",
     "type": "Cheat Sheet",
-    "stars": 2046,
-    "forks": 110,
-    "last_updated": "2026-11-02"
+    "stars": 2054,
+    "forks": 109,
+    "last_updated": "2026-12-02"
   },
   "Free Programming Books": {
     "github": "EbookFoundation/free-programming-books",
     "filePattern": "^books/free-programming-books-(langs|subjects)\\.md$",
     "category": "Development",
     "type": "Book",
-    "stars": 400682,
-    "forks": 67052,
-    "last_updated": "2026-11-02"
+    "stars": 403050,
+    "forks": 67359,
+    "last_updated": "2026-12-02"
   },
   "How Programming Works": {
     "github": "HowProgrammingWorks/Book",
@@ -245,16 +245,16 @@
     "type": "Book",
     "stars": 502,
     "forks": 85,
-    "last_updated": "2026-11-02"
+    "last_updated": "2026-12-02"
   },
   "The JS Way": {
     "github": "thejsway/thejsway",
     "filePattern": "^manuscript/([^/]+)\\.md$",
     "category": "Development",
     "type": "Book",
-    "stars": 7882,
-    "forks": 787,
-    "last_updated": "2026-11-02"
+    "stars": 7878,
+    "forks": 784,
+    "last_updated": "2026-12-02"
   },
   "reactnative.guide": {
     "github": "react-made-native-easy/book",
