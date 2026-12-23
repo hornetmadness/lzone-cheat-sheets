@@ -498,9 +498,9 @@
     "filePattern": "^([^/]+)/README.md$",
     "category": "ML",
     "type": "Book",
-    "stars": 5074,
-    "forks": 2053,
-    "last_updated": "2026-11-16"
+    "stars": 5071,
+    "forks": 2046,
+    "last_updated": "2026-12-23"
   },
   "IMDB Data in the Terminal": {
     "github": "vvijayan1/imdb_data_on_terminal",
@@ -508,91 +508,91 @@
     "type": "Tutorial",
     "stars": 7,
     "forks": 0,
-    "last_updated": "2026-11-16"
+    "last_updated": "2026-12-23"
   },
   "System Design 101": {
     "github": "ByteByteGoHq/system-design-101",
     "filePattern": "^(README)\\.md$",
     "category": "DevOps",
     "type": "Interview",
-    "stars": 91208,
-    "forks": 10172,
-    "last_updated": "2026-11-16"
+    "stars": 91859,
+    "forks": 10228,
+    "last_updated": "2026-12-23"
   },
   "System Design Primer": {
     "github": "donnemartin/system-design-primer",
     "filePattern": "^(README.*)\\.md$",
     "category": "DevOps",
     "type": "Interview",
-    "stars": 377984,
-    "forks": 59293,
-    "last_updated": "2026-11-16"
+    "stars": 381182,
+    "forks": 59592,
+    "last_updated": "2026-12-23"
   },
   "Cloud Outages Index": {
     "github": "lwindolf/cloud-outages",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
-    "last_updated": "2026-11-16"
+    "last_updated": "2026-12-23"
   },
   "Learn To Cloud": {
     "github": "learntocloud/learn-to-cloud",
     "filePattern": "^docs/(.*)/README.md$",
     "type": "Tutorial",
     "category": "DevOps",
-    "stars": 5775,
-    "forks": 905,
-    "last_updated": "2026-11-16"
+    "stars": 5765,
+    "forks": 903,
+    "last_updated": "2026-12-23"
   },
   "Google Cloud Guide": {
     "github": "mikeroyal/Google-Cloud-Guide",
     "type": "Cheat Sheet",
     "category": "DevOps",
-    "stars": 208,
-    "forks": 65,
-    "last_updated": "2026-11-16"
+    "stars": 211,
+    "forks": 66,
+    "last_updated": "2026-12-23"
   },
   "Awesome Security": {
     "github": "zbetcheckin/Security_list",
     "type": "Awesome",
     "category": "Security",
-    "stars": 1885,
-    "forks": 345,
-    "last_updated": "2026-11-16"
+    "stars": 1886,
+    "forks": 346,
+    "last_updated": "2026-12-23"
   },
   "Awesome Cloud Security": {
     "github": "4ndersonLin/awesome-cloud-security",
     "type": "Awesome",
     "category": "Security",
-    "stars": 2521,
-    "forks": 392,
-    "last_updated": "2026-11-16"
+    "stars": 2537,
+    "forks": 404,
+    "last_updated": "2026-12-23"
   },
   "Awesome AWS Security": {
     "github": "jassics/awesome-aws-security",
     "type": "Awesome",
     "category": "Security",
-    "stars": 1619,
-    "forks": 335,
-    "last_updated": "2026-11-16"
+    "stars": 1631,
+    "forks": 344,
+    "last_updated": "2026-12-23"
   },
   "AWSCookbook Security": {
     "github": "AWSCookbook/Security",
     "filePattern": "^(.*)/README.md",
     "type": "Documentation",
     "category": "Security",
-    "stars": 52,
-    "forks": 44,
-    "last_updated": "2026-11-16"
+    "stars": 53,
+    "forks": 45,
+    "last_updated": "2026-12-23"
   },
   "Awesome k8s Security": {
     "github": "magnologan/awesome-k8s-security",
     "type": "Awesome",
     "category": "Security",
-    "stars": 2010,
-    "forks": 313,
-    "last_updated": "2026-11-16"
+    "stars": 2016,
+    "forks": 332,
+    "last_updated": "2026-12-23"
   },
   "Reverse Shells": {
     "github": "d4t4s3c/Offensive-Reverse-Shell-Cheat-Sheet",
@@ -604,34 +604,34 @@
     "filePattern": "^docs/(.+)\\.md$",
     "type": "Cheat Sheet",
     "category": "Security",
-    "stars": 1052,
-    "forks": 516,
-    "last_updated": "2026-11-16"
+    "stars": 1057,
+    "forks": 519,
+    "last_updated": "2026-12-23"
   },
   "Azure Powershell": {
     "github": "andreipintica/Azure-PowerShell-CheatSheet",
     "type": "Cheat Sheet",
     "category": "DevOps",
     "stars": 122,
-    "forks": 153,
-    "last_updated": "2026-11-16"
+    "forks": 152,
+    "last_updated": "2026-12-23"
   },
   "Awesome Azure Architecture": {
     "github": "lukemurraynz/awesome-azure-architecture",
     "type": "Awesome",
     "category": "Cloud",
-    "stars": 1737,
-    "forks": 359,
-    "last_updated": "2026-11-16"
+    "stars": 1739,
+    "forks": 367,
+    "last_updated": "2026-12-23"
   },
   "Azure Monitoring Baseline": {
     "github": "Azure/azure-monitor-baseline-alerts",
     "filePattern": "^docs/content/(.+)\\.md$",
     "type": "Documentation",
     "category": "Cloud",
-    "stars": 324,
-    "forks": 348,
-    "last_updated": "2026-11-16"
+    "stars": 327,
+    "forks": 350,
+    "last_updated": "2026-12-23"
   },
   "Azure Security": {
     "github": "MicrosoftDocs/security",
@@ -656,25 +656,25 @@
     "filePattern": "^reference/docs-conceptual/(.+)\\.md$",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 2577,
-    "forks": 1738,
-    "last_updated": "2026-11-16"
+    "stars": 2599,
+    "forks": 1743,
+    "last_updated": "2026-12-23"
   },
   "MS Virtualization": {
     "github": "MicrosoftDocs/Virtualization-Documentation",
     "type": "Documentation",
     "category": "DevOps",
     "stars": 1924,
-    "forks": 1502,
-    "last_updated": "2026-11-16"
+    "forks": 1494,
+    "last_updated": "2026-12-23"
   },
   "Architecture Books": {
     "github": "mhadidg/software-architecture-books",
     "type": "Awesome",
     "category": "Architecture",
-    "stars": 11440,
-    "forks": 892,
-    "last_updated": "2026-11-16"
+    "stars": 11465,
+    "forks": 890,
+    "last_updated": "2026-12-23"
   },
   "Architecture Enterprise Patterns": {
     "github": "chanakaudaya/solution-architecture-patterns",
